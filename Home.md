@@ -33,3 +33,13 @@ Welcome to the TvDisplay wiki! Raspberry Pi 1
   * sudo systemctl enable home-assistant@osmc
   * sudo systemctl start home-assistant@osmc
 
+4. Installer Mosquitto
+  * sudo apt-get install mosquitto
+
+5. Changer la Config de Home-Assistant
+    * configuration.yaml
+
+6. Partage de Kodi pour lire Video
+
+7. Auto-Play Kodi
+

@@ -1,3 +1,4 @@
+````
 homeassistant:
   name: Home
   latitude: 46.357119
@@ -43,3 +44,4 @@ automation:
   action:
     service: homeassistant.turn_off
     entity_id: switch.mqtt_switch
+````

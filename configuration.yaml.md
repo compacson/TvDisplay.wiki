@@ -29,19 +29,22 @@ switch:
     state_topic: "enseigne/status"
 
 automation:
-  trigger:
-    platform: sun
-    event: sunset
-    offset: "-00:10:00"
-  action:
-    service: homeassistant.turn_on
-    entity_id: switch.mqtt_switch
+  - alias: 'Allumer coucher de Soleil'
+    trigger:
+      platform: sun
+      event: sunset
+      offset: "-00:10:00"
+    action:
+      service: homeassistant.turn_on
+      entity_id: switch.mqtt_switch
 
-  trigger:
-    platform: sun
-    event: sunrise
-    offset: "+00:10:00"
-  action:
-    service: homeassistant.turn_off
-    entity_id: switch.mqtt_switch
+  - alias: 'Fermer Lever Soleil'
+    trigger:
+      platform: sun
+      event: sunrise
+      offset: "+00:10:00"
+    action:
+      service: homeassistant.turn_off
+      entity_id: switch.mqtt_switch
+
 ````

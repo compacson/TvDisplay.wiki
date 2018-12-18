@@ -6,7 +6,7 @@ Welcome to the TvDisplay wiki! Raspberry Pi 1
     * password = osmc
 
 2. installer Python et Home assistant
-    * sudo apt-get install python3 python3-venv python3-pip
+    * sudo apt-get install python3-dev python3-pip
     * python3 -m pip install wheel
     * sudo apt-get install python3-setuptools
     * pip3 install homeassistant

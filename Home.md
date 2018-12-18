@@ -9,7 +9,7 @@ Welcome to the TvDisplay wiki! Raspberry Pi 1
     * sudo apt-get install python3 python3-venv python3-pip
     * python3 -m pip install wheel
     * sudo apt-get install python3-setuptools
-    * pip3 install homeassistant
+    * sudo pip3 install homeassistant
     * sudo reboot
 
 3. AutoStart

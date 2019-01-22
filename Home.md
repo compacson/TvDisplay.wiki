@@ -15,10 +15,12 @@ Welcome to the TvDisplay wiki! Raspberry Pi 1
   * sudo systemctl enable docker-compose-app
 
 4. Installer hass/mosquitto ...
-  * nano docker-compose.yaml  [docker-compose.yaml]
+  * nano docker-compose.yaml  
+[docker-compose.yaml](docker-compose.yaml)
 
 5. Changer la Config de Home-Assistant
-    * nano /home/osmc/docker/hass/configuration.yaml  [configuration.yaml]
+    * nano /home/osmc/docker/hass/configuration.yaml  
+[configuration.yaml](configuration.yaml)
 
 6. Partage de Kodi pour lire Video
   * Sur Osmc aller dans les services et installer Samba
@@ -26,6 +28,6 @@ Welcome to the TvDisplay wiki! Raspberry Pi 1
 
 7. Auto-Play Kodi
   * nano .kodi/userdata/autoexec.py
-  * copier fichier [autoexec.py]
+  * copier fichier [autoexex.py](autoexec.py)
   * sudo chmod 777 .kodi/userdata/autoexec.py
 

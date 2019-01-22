@@ -12,6 +12,7 @@ Welcome to the TvDisplay wiki! Raspberry Pi 1
 
 3. AutoStart
   * creer le service docker-compose.service
+[docker-compose.service](docker-compose.service)
   * sudo systemctl enable docker-compose-app
 
 4. Installer hass/mosquitto ...
@@ -28,6 +29,6 @@ Welcome to the TvDisplay wiki! Raspberry Pi 1
 
 7. Auto-Play Kodi
   * nano .kodi/userdata/autoexec.py
-  * copier fichier [autoexex.py](autoexec.py)
+  * copier fichier [autoexec.py](autoexec.py)
   * sudo chmod 777 .kodi/userdata/autoexec.py
 

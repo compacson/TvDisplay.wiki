@@ -5,34 +5,14 @@ Welcome to the TvDisplay wiki! Raspberry Pi 1
     * username = osmc
     * password = osmc
 
-2. installer Python et Home assistant
-    * sudo apt-get install python3 python3-venv python3-pip
-    * python3 -m pip install wheel
-    * sudo apt-get install python3-setuptools
-    * sudo pip3 install --upgrade setuptools
-    * sudo pip3 install homeassistant
+2. installer Docker et Docker-Compose
+    * sudo apt-get docker
+    * sudo apt-get docker-compose
     * sudo reboot
 
 3. AutoStart
-    * sudo nano -w /etc/systemd/system/home-assistant@osmc.service
-     
-```
-     [Unit]
-     Description=Home Assistant
-     After=network-online.target
 
-     [Service]
-     Type=simple
-     User=%i
-     ExecStart=/home/osmc/.local/bin/hass
-
-     [Install]
-     WantedBy=multi-user.target 
-```
-
-  * sudo systemctl --system daemon-reload
-  * sudo systemctl enable home-assistant@osmc
-  * sudo systemctl start home-assistant@osmc
+  * sudo systemctl --system docker
 
 4. Installer Mosquitto
   * sudo apt-get install mosquitto
